@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Backup directory
+backups/
+data_all/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-wheel-metadata/
+.installed.cfg
+*.egg-info/
+
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment files
+.env
+
+# Large models and data (stored externally)
+models/swin_fold4_best.pth
+data/

@@ -1,0 +1,6 @@
+image_path,filename,true_label,true_label_name
+/Rheumatoid-arthritis/data_holdout/image_judge_samples/patient1.jpeg,patient1.jpeg,1,erosive
+/Rheumatoid-arthritis/data_holdout/image_judge_samples/patient2.jpeg,patient2.jpeg,0,non_erosive
+/Rheumatoid-arthritis/data_holdout/image_judge_samples/patient3.png,patient3.png,1,erosive
+/Rheumatoid-arthritis/data_holdout/image_judge_samples/patient4.jpeg,patient4.jpeg,1,erosive
+/Rheumatoid-arthritis/data_holdout/image_judge_samples/patient5.bmp,patient5.bmp,0,non_erosive
