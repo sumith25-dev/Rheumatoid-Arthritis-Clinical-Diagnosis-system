@@ -16,7 +16,7 @@ A dual-modal clinical decision support system combining blood test analysis and 
 ## 🚀 Quick Start 
 
 ```bash
-git clone https://github.com/maxQterminal/Rheumatoid-arthritis.git
+git clone https://github.com/sumith25-dev/Rheumatoid-Arthritis-Clinical-Diagnosis-system.git
 ```
 make sure to copy image model from [Google Drive](https://drive.google.com/drive/folders/1n0sRDmAKn2VuUNyhPv9ZZ_ytOiYQop5j?usp=sharing)(347.6 MB) and paste it in  Rheumatoid-arthritis/models/  before running project
 
